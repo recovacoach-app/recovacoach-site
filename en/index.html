@@ -294,7 +294,7 @@
   <!-- ============ Privacy Policy ============ -->
   <div class="doc" id="privacy">
     <h2>Privacy Policy</h2>
-    <div class="doc-date">Effective date: September 2, 2026<br>Last updated: October 6, 2026</div>
+    <div class="doc-date">Effective date: September 2, 2026<br>Last updated: October 31, 2026</div>
 
     <section>
       <p>RecovaCoach (the “App”) respects your privacy and handles information in accordance with the following policy.</p>
@@ -312,21 +312,21 @@
         </tr>
         <tr>
           <td>Usage analytics</td>
-          <td>Screen views, feature usage, how you heard about the App (only if you answer the in-app question), and whether you have entered your profile (age and body type; the values you enter are never sent) (in a form that does not personally identify you)</td>
-          <td>PostHog (third-party analytics service)</td>
+          <td>Screen views, feature usage, how you heard about the App (only if you answer the in-app question), whether you have entered your profile (age and body type; the values you enter are never sent), and device information (model, OS version, language and region settings, time zone, screen size, and app version). This is linked to a random ID created by the App, not to your name or email address</td>
+          <td>PostHog (third-party analytics service, United States)</td>
         </tr>
         <tr>
           <td>Purchase information</td>
-          <td>Subscription purchase and cancellation status</td>
-          <td>RevenueCat, Apple, PostHog (analytics)</td>
+          <td>Subscription purchase, renewal, and cancellation status, purchase IDs, and price and currency (linked to a random ID, not to your name or email address)</td>
+          <td>RevenueCat (United States), Apple, PostHog (analytics)</td>
         </tr>
         <tr>
           <td>Notifications</td>
           <td>Notification permission status</td>
-          <td>On your device</td>
+          <td>On your device (whether you allowed notifications, and which notification switches are on or off, are also included in usage analytics)</td>
         </tr>
       </table>
-      <p><strong>Your height, weight, age, sex, muscle mass, body fat percentage, and workout logs are stored only on your device and are never sent to external servers.</strong> Usage analytics never include your name, email address, specific workout values (such as weights or reps), or exercise names.</p>
+      <p><strong>Your height, weight, age, sex, muscle mass, body fat percentage, and workout logs are stored only on your device and are never sent to external servers.</strong> Usage analytics never include your name, email address, specific workout values (such as weights or reps), or exercise names. The IP address of your connection remains in our analytics service's records, but we do not use it to determine your location or in our analysis.</p>
       <p>Images for the share feature are created on your device. Any photo you choose for an image is also used only on your device, to create the image. A created image (including any photo you chose) is passed to a destination you choose (such as your photo library or another app like Instagram) only when you choose to save or share it. The App itself never sends your images or photos to external servers. After an image is passed, it is handled under the privacy policy of the service you shared it with.</p>
     </section>
 
@@ -334,9 +334,10 @@
       <h3><span class="num">2</span>Third-Party Services</h3>
       <p>The App uses the following third-party services. Please also review the privacy policy of each service.</p>
       <ul>
-        <li>PostHog (usage analytics)</li>
-        <li>RevenueCat (subscription management)</li>
-        <li>Apple (App Store payments and notification delivery)</li>
+        <li>PostHog (usage analytics, United States)</li>
+        <li>RevenueCat (subscription management, United States)</li>
+        <li>Apple (App Store payments, notification delivery, and checking for the latest version)</li>
+        <li>Google (Gmail, for receiving support emails)</li>
       </ul>
     </section>
 
@@ -352,16 +353,75 @@
 
     <section>
       <h3><span class="num">5</span>Contact</h3>
-      <p>For questions about this policy, please reach us using the details in the “Contact” section below.</p>
+      <p>The App is operated by Riki Nakano, an individual based in Japan. For questions about this policy (including requests to access or delete personal data), please reach us at the email address in the “Contact” section below. We can tell you our postal address by email on request.</p>
     </section>
 
     <section>
-      <h3><span class="num">6</span>Changes to This Policy</h3>
+      <h3><span class="num">6</span>Information for Users in the EU/EEA, the UK, and Switzerland</h3>
+      <p>If you live in the European Union, the European Economic Area (EEA), the United Kingdom, or Switzerland, we provide the following information under the EU General Data Protection Regulation (GDPR), the UK GDPR, and the Swiss Federal Act on Data Protection.</p>
+      <p><strong>Controller.</strong> The controller of your personal data is the operator of the App (Riki Nakano, Japan). You can contact us at the email address in the “Contact” section.</p>
+      <p><strong>What we process, why, and on what legal basis</strong></p>
+      <table class="data-table">
+        <tr><th>Information</th><th>Purpose</th><th>Legal basis</th></tr>
+        <tr>
+          <td>Purchase information</td>
+          <td>To provide Pro features and manage your subscription (RevenueCat, Apple)</td>
+          <td>Performance of a contract (GDPR Art. 6(1)(b))</td>
+        </tr>
+        <tr>
+          <td>Purchase statistics</td>
+          <td>To understand the number of subscriptions and improve the App (sent from RevenueCat to PostHog)</td>
+          <td>Legitimate interests (Art. 6(1)(f))</td>
+        </tr>
+        <tr>
+          <td>Usage analytics</td>
+          <td>To improve the App. From version 1.3.5, we plan not to send usage analytics in Europe, as described below</td>
+          <td>Legitimate interests (Art. 6(1)(f))</td>
+        </tr>
+        <tr>
+          <td>Checking for the latest version</td>
+          <td>To let you know about new versions (the App asks Apple's public information service, together with the country of your region setting)</td>
+          <td>Legitimate interests (Art. 6(1)(f))</td>
+        </tr>
+        <tr>
+          <td>Support emails (email address, name, and message)</td>
+          <td>To answer your questions</td>
+          <td>Legitimate interests (Art. 6(1)(f)), or steps taken at your request (Art. 6(1)(b))</td>
+        </tr>
+      </table>
+      <p>The current version of the App also sends usage analytics in Europe. From version 1.3.5, we plan to stop sending usage analytics if your device's region setting or time zone is in Europe (the EU/EEA, the UK, or Switzerland).</p>
+      <p><strong>Recipients and international transfers</strong></p>
+      <ul>
+        <li>PostHog, Inc. (United States): usage analytics and purchase statistics. Certified under the EU-U.S. Data Privacy Framework (including the UK Extension and the Swiss-U.S. Data Privacy Framework)</li>
+        <li>RevenueCat, Inc. (United States): subscription management. Protected under the EU Standard Contractual Clauses</li>
+        <li>Apple: App Store payments, notification delivery, and checking for the latest version, under Apple's privacy policy</li>
+        <li>Google (Gmail): receiving support emails</li>
+        <li>The operator is based in Japan. Japan is recognized by the EU and the UK as providing an adequate level of protection for personal data</li>
+      </ul>
+      <p><strong>How long we keep data</strong></p>
+      <ul>
+        <li>Usage analytics: kept for the retention period of our analytics service (PostHog). According to PostHog, data is kept for 1 year on its free plan and 7 years on its paid plans, and may be deleted after that</li>
+        <li>Purchase information: for as long as needed to manage your subscription, and as required for accounting or by law</li>
+        <li>Support emails: deleted once your request has been handled and they are no longer needed</li>
+      </ul>
+      <p><strong>Your rights</strong></p>
+      <p>You have the right to ask us to give you access to your data, correct it, delete it, restrict how we use it, stop using it on the basis of legitimate interests (objection), and give it to you in a portable form (data portability). You also have the right to lodge a complaint with the data protection authority in the country where you live.</p>
+      <p>To make a request, please email us at the address in the “Contact” section, with “Privacy request” in the subject line. We will normally reply within one month.</p>
+      <p>Purchase information and usage analytics are linked to a random ID, not to your name or email address, so we are normally unable to tell which data belongs to you (GDPR Art. 11). If you give us details that help us find it, such as the date of purchase or the order ID on your Apple receipt, we will do what we can. Data stored on your device (such as your workout logs and profile) never reaches us, so you can delete it yourself as described in “4 Deleting Your Data.”</p>
+      <p><strong>Other information</strong></p>
+      <ul>
+        <li>Purchase information is necessary to use Pro. We do not ask you to provide any other information</li>
+        <li>We do not make decisions based solely on automated processing (including profiling) that have legal or similarly significant effects on you. Today's workout suggestion is calculated on your device</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3><span class="num">7</span>Changes to This Policy</h3>
       <p>This policy may be revised as necessary. We will notify you in the App of any significant changes.</p>
     </section>
 
     <section>
-      <h3><span class="num">7</span>Language</h3>
+      <h3><span class="num">8</span>Language</h3>
       <p>This policy was originally written in Japanese. If there is any inconsistency between this English translation and the <a href="../#privacy" hreflang="ja">Japanese version</a>, the Japanese version prevails.</p>
     </section>
   </div>
