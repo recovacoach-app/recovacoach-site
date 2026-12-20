@@ -6,9 +6,6 @@
 <title>RecovaCoach - Support & Legal</title>
 <link rel="alternate" hreflang="ja" href="https://recovacoach-app.github.io/recovacoach-site/">
 <link rel="alternate" hreflang="en" href="https://recovacoach-app.github.io/recovacoach-site/en/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #f7f6f2;
@@ -294,7 +291,7 @@
   <!-- ============ Privacy Policy ============ -->
   <div class="doc" id="privacy">
     <h2>Privacy Policy</h2>
-    <div class="doc-date">Effective date: September 2, 2026<br>Last updated: October 31, 2026</div>
+    <div class="doc-date">Effective date: September 2, 2026<br>Last updated: December 20, 2026</div>
 
     <section>
       <p>RecovaCoach (the “App”) respects your privacy and handles information in accordance with the following policy.</p>
@@ -311,8 +308,13 @@
           <td><span class="tag">On your device only</span> Not sent externally</td>
         </tr>
         <tr>
+          <td>Apple Health data (only if you use the integration)</td>
+          <td>Workout times, types, and duration, whether a workout was recorded on Apple Watch, heart rate, and calories (see “Apple Health integration” below)</td>
+          <td><span class="tag">On your device only</span> Not sent externally</td>
+        </tr>
+        <tr>
           <td>Usage analytics</td>
-          <td>Screen views, feature usage, how you heard about the App (only if you answer the in-app question), whether you have entered your profile (age and body type; the values you enter are never sent), and device information (model, OS version, language and region settings, time zone, screen size, and app version). This is linked to a random ID created by the App, not to your name or email address</td>
+          <td>Screen views, feature usage, how you heard about the App (only if you answer the in-app question), whether you have entered your profile (age and body type; the values you enter are never sent), and device information (model, OS version, language and region settings, time zone, screen size, app version, whether an Apple Watch is paired with your iPhone, and whether the App is installed on that Apple Watch). This is linked to a random ID created by the App, not to your name or email address</td>
           <td>PostHog (third-party analytics service, United States)</td>
         </tr>
         <tr>
@@ -326,8 +328,20 @@
           <td>On your device (whether you allowed notifications, and which notification switches are on or off, are also included in usage analytics)</td>
         </tr>
       </table>
-      <p><strong>Your height, weight, age, sex, muscle mass, body fat percentage, and workout logs are stored only on your device and are never sent to external servers.</strong> Usage analytics never include your name, email address, specific workout values (such as weights or reps), or exercise names. The IP address of your connection remains in our analytics service's records, but we do not use it to determine your location or in our analysis.</p>
+      <p><strong>Your height, weight, age, sex, muscle mass, body fat percentage, workout logs, and Health data read by the App are stored only on your device and are never sent to external servers.</strong> Usage analytics never include your name, email address, specific workout values (such as weights or reps), or exercise names. The IP address of your connection remains in our analytics service's records, but we do not use it to determine your location or in our analysis.</p>
       <p>Images for the share feature are created on your device. Any photo you choose for an image is also used only on your device, to create the image. A created image (including any photo you chose) is passed to a destination you choose (such as your photo library or another app like Instagram) only when you choose to save or share it. The App itself never sends your images or photos to external servers. After an image is passed, it is handled under the privacy policy of the service you shared it with.</p>
+      <p><strong>Apple Health integration (from version 1.4.0)</strong></p>
+      <p>The App uses Apple Health (HealthKit) only if you turn on “Save workouts to Health” or “Import Apple Watch data” under “Health Sync” in the App's settings, or tap “Start workout” in the App on Apple Watch. The App asks for Health permission when you turn a switch on (on Apple Watch, the first time you tap “Start workout”).</p>
+      <ul>
+        <li><strong>Saving (iPhone)</strong>: if you turn on “Save workouts to Health,” the training you log in the App is saved to Apple Health as strength training workouts with only their start and end times. Training logged before the day you turn it on is not saved. Exercises, weights, reps, and calories estimated by the App are not saved. If you edit or delete your logs in the App, or another app (such as Apple Watch) saves a workout for the same time, the App may update or delete the workouts it saved. To avoid saving the same training twice, the App reads the times, types, and sources (such as whether a workout was recorded on Apple Watch) of workouts saved to Apple Health by other apps.</li>
+        <li><strong>Saving (Apple Watch)</strong>: if you tap “Start workout” in the App on Apple Watch, the workout is saved to Apple Health as a strength training workout, together with the heart rate and calories measured by Apple Watch. During the workout, your heart rate and calories are shown on the Apple Watch screen.</li>
+        <li><strong>Reading (Pro)</strong>: if you turn on “Import Apple Watch data,” the App reads the duration, heart rate (average and maximum), and calories of workouts (such as those recorded on Apple Watch) that overlap the training you log in the App, and shows them alongside that day's log.</li>
+        <li>The “estimated” calories shown in the App are a rough figure calculated on your device from the body weight you entered in the App and the duration of your training. They are not saved to Apple Health.</li>
+        <li>Health data read by the App is used only on your devices (iPhone and Apple Watch). It is never sent to our servers or to our analytics service, and it is not included in backups or CSV exports. We do not use it for advertising or marketing.</li>
+        <li>Usage analytics (PostHog) only receive whether you turned the switches on, the status of the permission to save to Apple Health, that a workout was saved to Apple Health, which kind of display was shown (Apple Watch figures, an estimate, or a Pro notice), and that a workout was started or ended on Apple Watch (with the time it happened). Values read from Apple Health, such as heart rate, calories, or workout duration, are never sent.</li>
+        <li>Data exchanged between Apple Watch and iPhone (such as sets you log on Apple Watch) is transferred using Apple's system and never passes through our servers.</li>
+        <li>You can stop saving and reading on iPhone at any time by turning off the switches under “Health Sync” in the App's settings. On Apple Watch, the App saves a workout only when you tap “Start workout.” You can change Health permissions in iPhone Settings › Privacy &amp; Security › Health › RecovaCoach. Workouts saved to Apple Health remain there even if you delete the App, and can be deleted in the Health app. Data saved to Apple Health is handled under Apple's privacy policy.</li>
+      </ul>
     </section>
 
     <section>
@@ -375,7 +389,7 @@
         </tr>
         <tr>
           <td>Usage analytics</td>
-          <td>To improve the App. From version 1.3.5, we plan not to send usage analytics in Europe, as described below</td>
+          <td>To improve the App. From version 1.3.5, usage analytics are not sent in Europe, as described below</td>
           <td>Legitimate interests (Art. 6(1)(f))</td>
         </tr>
         <tr>
@@ -389,7 +403,7 @@
           <td>Legitimate interests (Art. 6(1)(f)), or steps taken at your request (Art. 6(1)(b))</td>
         </tr>
       </table>
-      <p>The current version of the App also sends usage analytics in Europe. From version 1.3.5, we plan to stop sending usage analytics if your device's region setting or time zone is in Europe (the EU/EEA, the UK, or Switzerland).</p>
+      <p>From version 1.3.5, if your device's region setting or time zone is in Europe (the EU/EEA, the UK, or Switzerland), the App does not send usage analytics, and does not store a new analytics ID on your device. Version 1.3.4 and earlier still send usage analytics in Europe. Analytics data that has already been sent is kept for the retention period described below.</p>
       <p><strong>Recipients and international transfers</strong></p>
       <ul>
         <li>PostHog, Inc. (United States): usage analytics and purchase statistics. Certified under the EU-U.S. Data Privacy Framework (including the UK Extension and the Swiss-U.S. Data Privacy Framework)</li>
@@ -429,7 +443,7 @@
   <!-- ============ Terms of Use ============ -->
   <div class="doc" id="terms">
     <h2>Terms of Use</h2>
-    <div class="doc-date">Effective date: September 2, 2026</div>
+    <div class="doc-date">Effective date: September 2, 2026<br>Last updated: December 20, 2026</div>
 
     <section>
       <p>These Terms of Use (the “Terms”) set out the conditions for using RecovaCoach (the “App”). By using the App, you are deemed to have agreed to these Terms.</p>
@@ -455,7 +469,7 @@
       <p>The recovery time estimates and workout suggestions provided by the App <strong>are intended as general information and are not medical advice.</strong></p>
       <ul>
         <li>Please train at your own discretion and responsibility</li>
-        <li>The operator is not liable for any injury, illness, or other damages arising from your use of the App</li>
+        <li>To the extent permitted by law, the operator is not liable for any injury, illness, or other damages arising from your use of the App</li>
         <li>If you have a medical condition or any concerns about your health, please consult a doctor before you start training</li>
         <li>We do not guarantee the accuracy of the information provided by the App</li>
       </ul>
